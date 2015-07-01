@@ -15,6 +15,7 @@ Oyoyoyster
 ## Try out our mobile web site
 
 ## Pic of our persona
+![](https://mail.google.com/mail/u/0/?ui=2&ik=63de1ba985&view=att&th=14e47448520112ac&attid=0.1&disp=safe&zw)
 
 ## Pics of our design
 
