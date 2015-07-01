@@ -15,7 +15,7 @@ Oyoyoyster
 ## Try out our mobile web site
 
 ## Pic of our persona
-![JAMES Zeller](http://psychos.io/oyoy.jpg/)
+![JAMES Zeller](psychos.io/oyoy.jpg)
 
 ## Pics of our design
 
