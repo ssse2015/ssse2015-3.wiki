@@ -2,7 +2,7 @@ Welcome to the ssse2015-3 wiki!
 
 ## App name
 
-#Oyoyoyster
+\#Oyoyoyster
 
 ## Pic of the team
 
