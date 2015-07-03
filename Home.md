@@ -26,3 +26,4 @@ http://bit.ly/oyoyoyster
 ## Pics of our design
 
 ## Presentation 
+[Presentation](bit.ly/oyoypresent)
