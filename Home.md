@@ -1,7 +1,7 @@
 Welcome to the ssse2015-3 wiki!
 
 ## App name
-Oyoyoyster
+#Oyoyoyster
 
 ## Pic of the team
 
@@ -10,7 +10,7 @@ Oyoyoyster
 
 ## Tweetpitch
 Want to eat at a delicious seafood restaurant with a way to give back to the New York community?
-Find out how with #Oyoyoyster!
+Find out how with <b> #Oyoyoyster</b>!
 
 ## Icon
 <img src="https://github.com/azeit0113/pacewebsite3/blob/master/assets/Oyoyoyster_logo.gif" />
