@@ -11,9 +11,12 @@ Oyoyoyster
 ## Tweetpitch
 Want to eat at a delicious seafood restaurant with a way to give back to the New York community?
 Find out how with #Oyoyoyster!
+
 ## Icon
 <img src="https://github.com/azeit0113/pacewebsite3/blob/master/assets/Oyoyoyster_logo.gif" />
+
 ## Try out our mobile web site
+http://bit.ly/oyoyoyster
 
 ## Pic of our persona
 ![JAMES Zeller](http://psychos.io/oyoy.jpg)
